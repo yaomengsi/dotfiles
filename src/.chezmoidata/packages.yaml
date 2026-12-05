@@ -37,6 +37,27 @@ packages:
       - "openssl" # curl https
       - "openssl-devel" # rust sccache
       - "rsync"
+      # cpp
+      - "gdb"
+      - "valgrind"
+      - "strace"
+      - "bpftrace"
+      - "dwarves"
+      - "libasan"
+      - "libubsan"
+      - "libtsan"
+      - "realtime-tests"
+      - "wireshark-cli"
+      - "socat"
+      - "iproute-tc"
+      - "flamegraph"
+      - "hwloc"
+      - "chrony"
+      # real fedora
+      - "kernel-tools"
+      - "grubby"
+      - "ethtool"
+      - "realtime-tests"
     ubuntu:
       - "git"
     arch:
