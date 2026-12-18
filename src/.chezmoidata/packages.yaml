@@ -37,6 +37,8 @@ packages:
       - "openssl" # curl https
       - "openssl-devel" # rust sccache
       - "rsync"
+      # - "headscale"
+      - "tailscale"
       # cpp
       - "gdb"
       - "valgrind"
