@@ -68,6 +68,7 @@ packages:
       - "alacritty"
       - "ibus-table-chinese-wubi-jidian"
       - "deskflow"
+      # - "wechat"
       # - "vscode"
       # - "cursor"
       # - "chatgpt"
@@ -90,10 +91,13 @@ packages:
       - gnome-shell-extension-user-theme
       - gnome-tweaks
     flathub:
+      - "com.usebottles.bottles"
       - "com.google.Chrome"
       # - "com.visualstudio.code"
       - "com.bilingify.readest"
       # - "com.tencent.WeChat"
+      - "cn.feishu.Feishu"
       - "io.dbeaver.DBeaverCommunity"
       - "com.getpostman.Postman"
       - "org.telegram.desktop"
+      # - "com.discordapp.Discord"

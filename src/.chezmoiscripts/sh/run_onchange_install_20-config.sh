@@ -2,6 +2,8 @@
 
 set -eufo pipefail
 
+mkdir -p ~/Applications
+
 mkdir -p ~/etc/supervisor
 mkdir -p ~/opt/supervisor
 

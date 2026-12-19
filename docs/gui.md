@@ -6,80 +6,80 @@ Windows 那一列就是你现在装着的版本，所以全是 ✅。
 
 ## 开发工具
 
-| 软件                          | Windows | macOS |        Fedora        |        Ubuntu        |
-| ----------------------------- | :-----: | :---: | :------------------: | :------------------: |
-| Zed                           |    ✅    |   ✅   |          ✅           |          ✅           |
-| VS Code                       |    ✅    |   ✅   |          ✅           |          ✅           |
-| Warp                          |    ✅    |   ✅   |          ✅           |          ✅           |
-| Alacritty                     |    ✅    |   ✅   |          ✅           |          ✅           |
-| Neovide                       |    ✅    |   ✅   |          ✅           |          ✅           |
-| Postman                       |    ✅    |   ✅   |          ✅           |          ✅           |
-| DBeaver                       |    ✅    |   ✅   |          ✅           |          ✅           |
-| MongoDB Compass               |    ✅    |   ✅   |          ✅           |          ✅           |
-| Another Redis Desktop Manager |    ✅    |   ✅   |          ✅           |          ✅           |
-| NoSQLBooster                  |    ✅    |   ✅   |          ✅           |          ✅           |
-| CC Switch                     |    ✅    |   ✅   |          ✅           |          ✅           |
-| Cursor                        |    ✅    |   ✅   |          ✅           |          ✅           |
-| Orca                          |    ✅    |   ✅   |          ✅           |          ✅           |
-| Paseo                         |    ✅    |   ✅   |          ✅           |          ✅           |
-| DeepSeek Harness              |    ✅    |   ✅   |   🔄 `npx` 网页界面   |   🔄 `npx` 网页界面   |
-| WorkBuddy                     |    ✅    |   ✅   | 🔄 CodeBuddy 命令行版 | 🔄 CodeBuddy 命令行版 |
+| 软件                          | Windows | macOS |        Fedora         |        Ubuntu         |
+| ----------------------------- | :-----: | :---: | :-------------------: | :-------------------: |
+| Zed                           |   ✅    |  ✅   |          ✅           |          ✅           |
+| VS Code                       |   ✅    |  ✅   |          ✅           |          ✅           |
+| Warp                          |   ✅    |  ✅   |          ✅           |          ✅           |
+| Alacritty                     |   ✅    |  ✅   |          ✅           |          ✅           |
+| Neovide                       |   ✅    |  ✅   |          ✅           |          ✅           |
+| Postman                       |   ✅    |  ✅   |          ✅           |          ✅           |
+| DBeaver                       |   ✅    |  ✅   |          ✅           |          ✅           |
+| MongoDB Compass               |   ✅    |  ✅   |          ✅           |          ✅           |
+| Another Redis Desktop Manager |   ✅    |  ✅   |          ✅           |          ✅           |
+| NoSQLBooster                  |   ✅    |  ✅   |          ✅           |          ✅           |
+| CC Switch                     |   ✅    |  ✅   |          ✅           |          ✅           |
+| Cursor                        |   ✅    |  ✅   |          ✅           |          ✅           |
+| Orca                          |   ✅    |  ✅   |          ✅           |          ✅           |
+| Paseo                         |   ✅    |  ✅   |          ✅           |          ✅           |
+| DeepSeek Harness              |   ✅    |  ✅   |   🔄 `npx` 网页界面   |   🔄 `npx` 网页界面   |
+| WorkBuddy                     |   ✅    |  ✅   | 🔄 CodeBuddy 命令行版 | 🔄 CodeBuddy 命令行版 |
 
 ## AI 客户端
 
-| 软件    | Windows | macOS |   Fedora   |   Ubuntu   |
-| ------- | :-----: | :---: | :--------: | :--------: |
-| Claude  |    ✅    |   ✅   | 🌐 + 命令行 | 🌐 + 命令行 |
-| ChatGPT |    ✅    |   ✅   |     🌐      |     🌐      |
-| Codex   |    ✅    |   ✅   | 🌐 + 命令行 | 🌐 + 命令行 |
-| 豆包    |    ✅    |   ✅   |     🌐      |     🌐      |
-| 元宝    |    ✅    |   ✅   |     🌐      |     🌐      |
-| 千问    |    ✅    |   ✅   |     🌐      |     🌐      |
+| 软件    | Windows | macOS |   Fedora    |   Ubuntu    |
+| ------- | :-----: | :---: | :---------: | :---------: |
+| Claude  |   ✅    |  ✅   | 🌐 + 命令行 | 🌐 + 命令行 |
+| ChatGPT |   ✅    |  ✅   |     🌐      |     🌐      |
+| Codex   |   ✅    |  ✅   | 🌐 + 命令行 | 🌐 + 命令行 |
+| 豆包    |   ✅    |  ✅   |     🌐      |     🌐      |
+| 元宝    |   ✅    |  ✅   |     🌐      |     🌐      |
+| 千问    |   ✅    |  ✅   |     🌐      |     🌐      |
 
 ## 聊天和办公
 
-| 软件       | Windows | macOS |     Fedora      |     Ubuntu      |
-| ---------- | :-----: | :---: | :-------------: | :-------------: |
-| 微信       |    ✅    |   ✅   |        ✅        |        ✅        |
-| 飞书       |    ✅    |   ✅   |        ✅        |        ✅        |
-| Telegram   |    ✅    |   ✅   |        ✅        |        ✅        |
-| Discord    |    ✅    |   ✅   |        ✅        |        ✅        |
-| ToDesk     |    ✅    |   ✅   |        ✅        |        ✅        |
-| WPS Office |    ✅    |   ✅   |        ✅        |        ✅        |
-| 微信输入法 |    ✅    |   ✅   | 🔄 fcitx5 + rime | 🔄 fcitx5 + rime |
+| 软件       | Windows | macOS |      Fedora      |      Ubuntu      |
+| ---------- | :-----: | :---: | :--------------: | :--------------: |
+| 微信       |   ✅    |  ✅   |        ✅        |        ✅        |
+| 飞书       |   ✅    |  ✅   |        ✅        |        ✅        |
+| Telegram   |   ✅    |  ✅   |        ✅        |        ✅        |
+| Discord    |   ✅    |  ✅   |        ✅        |        ✅        |
+| ToDesk     |   ✅    |  ✅   |        ✅        |        ✅        |
+| WPS Office |   ✅    |  ✅   |        ✅        |        ✅        |
+| 微信输入法 |   ✅    |  ✅   | 🔄 fcitx5 + rime | 🔄 fcitx5 + rime |
 
 ## 代理
 
 | 软件            | Windows | macOS | Fedora | Ubuntu |
 | --------------- | :-----: | :---: | :----: | :----: |
-| Clash Verge Rev |    ✅    |   ✅   |   ✅    |   ✅    |
-| Clash Party     |    ✅    |   ✅   |   ✅    |   ✅    |
+| Clash Verge Rev |   ✅    |  ✅   |   ✅   |   ✅   |
+| Clash Party     |   ✅    |  ✅   |   ✅   |   ✅   |
 
 ## 金融
 
-| 软件     | Windows | macOS |                  Fedora                   | Ubuntu |
-| -------- | :-----: | :---: | :---------------------------------------: | :----: |
-| Binance  |    ✅    |   ✅   |                     ✅                     |   ✅    |
-| 富途牛牛 |    ✅    |   ✅   | ⚠️ 官方只写了支持 Ubuntu，下载页没看到 rpm |   ✅    |
-| OKX      |    ✅    |   ✅   |                     🌐                     |   🌐    |
-| 金十数据 |    ✅    |   ✅   |                     🌐                     |   🌐    |
+| 软件     | Windows | macOS |                   Fedora                   | Ubuntu |
+| -------- | :-----: | :---: | :----------------------------------------: | :----: |
+| Binance  |   ✅    |  ✅   |                     ✅                     |   ✅   |
+| 富途牛牛 |   ✅    |  ✅   | ⚠️ 官方只写了支持 Ubuntu，下载页没看到 rpm |   ✅   |
+| OKX      |   ✅    |  ✅   |                     🌐                     |   🌐   |
+| 金十数据 |   ✅    |  ✅   |                     🌐                     |   🌐   |
 
 ## 其他
 
 | 软件     | Windows | macOS | Fedora | Ubuntu |
 | -------- | :-----: | :---: | :----: | :----: |
-| Deskflow |    ✅    |   ✅   |   ✅    |   ✅    |
-| Readest  |    ✅    |   ✅   |   ✅    |   ✅    |
+| Deskflow |   ✅    |  ✅   |   ✅   |   ✅   |
+| Readest  |   ✅    |  ✅   |   ✅   |   ✅   |
 
 ---
 
 ## 汇总（共 37 个）
 
-|        | Windows | macOS |  Fedora  | Ubuntu |
-| ------ | :-----: | :---: | :------: | :----: |
+|         | Windows | macOS |  Fedora   | Ubuntu |
+| ------- | :-----: | :---: | :-------: | :----: |
 | ✅ 原生 |   37    |  37   | 25 + 1 ⚠️ |   26   |
-| 🔄 替代 |    0    |   0   |    3     |   3    |
-| 🌐 网页 |    0    |   0   |    8     |   8    |
+| 🔄 替代 |    0    |   0   |     3     |   3    |
+| 🌐 网页 |    0    |   0   |     8     |   8    |
 
 ## 结论
 

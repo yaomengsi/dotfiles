@@ -26,6 +26,14 @@ sudo dnf install -y {{ .packages.common | join " " }}
 sudo dnf install -y {{ .packages.linux.fedora | join " " }}
 
 {{     if not .is_wsl }}
+
+# spark store
+sudo dnf copr enable -y xmp360/spark-store
+sudo dnf install -y spark-store
+
+# distrobox
+sudo dnf install -y distrobox podman
+
 sudo dnf install -y {{ .packages.linux.gui | join " " }}
 flatpak install -y flathub {{ .packages.linux.flathub | join " " }}
 {{     end -}}
