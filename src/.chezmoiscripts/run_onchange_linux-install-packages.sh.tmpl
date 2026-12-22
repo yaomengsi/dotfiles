@@ -31,6 +31,10 @@ sudo dnf install -y {{ .packages.linux.fedora | join " " }}
 sudo dnf copr enable -y xmp360/spark-store
 sudo dnf install -y spark-store
 
+# multi-display-adjustment
+sudo dnf copr enable -y hopsayer/ddcutil-service
+sudo dnf install -y ddcutil-service
+
 # distrobox
 sudo dnf install -y distrobox podman
 

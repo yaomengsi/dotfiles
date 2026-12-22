@@ -44,6 +44,7 @@ packages:
       - "valgrind"
       - "strace"
       - "bpftrace"
+      - "perf"
       - "dwarves"
       - "libasan"
       - "libubsan"
@@ -66,8 +67,11 @@ packages:
       - "git"
     gui:
       - "alacritty"
+      - "ibus-rime"
+      - "librime-data-wubi"
       - "ibus-table-chinese-wubi-jidian"
       - "deskflow"
+      - "hwloc-gui"
       # - "wechat"
       # - "vscode"
       # - "cursor"
@@ -93,6 +97,7 @@ packages:
     flathub:
       - "com.usebottles.bottles"
       - "com.google.Chrome"
+      - "dev.zed.Zed"
       # - "com.visualstudio.code"
       - "com.bilingify.readest"
       # - "com.tencent.WeChat"
